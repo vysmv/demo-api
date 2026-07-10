@@ -1,1 +1,2 @@
 # demo-api
+Educational project
