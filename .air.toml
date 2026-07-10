@@ -1,0 +1,26 @@
+root = "."
+
+[build]
+cmd = "go build -buildvcs=false -o ./bin/demo-api ./cmd/demo-api"
+entrypoint = "./bin/demo-api"
+
+args_bin = [
+]
+
+include_ext = ["go"]
+
+exclude_dir = [
+    ".git",
+    "vendor",
+    "app/bin",
+    "docker"
+]
+
+delay = 3000
+send_interrupt = true
+kill_delay = "500ms"
+
+stop_on_error = true
+
+[log]
+time = true
