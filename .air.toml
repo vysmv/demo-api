@@ -5,6 +5,8 @@ cmd = "go build -buildvcs=false -o ./bin/demo-api ./cmd/demo-api"
 entrypoint = "./bin/demo-api"
 
 args_bin = [
+    "-port=8080",
+    "-env=development"
 ]
 
 include_ext = ["go"]
