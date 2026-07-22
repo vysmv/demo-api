@@ -17,6 +17,7 @@ RUN curl -L https://github.com/golang-migrate/migrate/releases/download/v4.16.2/
     mv migrate /usr/local/bin/migrate
 
 ENV PATH="/root/go/bin:${PATH}"
+
 ENV GOFLAGS="-buildvcs=false"
 
 COPY go.mod go.sum ./

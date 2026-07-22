@@ -6,7 +6,11 @@ entrypoint = "./bin/demo-api"
 
 args_bin = [
     "-port=8080",
-    "-env=development"
+    "-env=development",
+    "-db-dsn=postgres://vysmv:secret@postgres/demo_api?sslmode=disable",
+    "-db-max-open-conns=25",
+    "-db-max-idle-conns=25",
+    "-db-max-idle-time=15m"
 ]
 
 include_ext = ["go"]
